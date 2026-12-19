@@ -14,9 +14,6 @@ The mechanic:
 1. Tyler makes a correction mid-session ("that's wrong, it should be X")
 2. Claude immediately asks: "Should I add that as a rule to CLAUDE.md?"
 3. If yes — Claude edits CLAUDE.md, appends to the Learned Rules Log with today's date and what triggered it, and promotes it to "Rules Claude Gets Wrong" if it's universal
-4. At end of session, run `/wrap-up` — it auto-reviews the conversation for additional improvements and applies them
-
-Run `/reflect` at any time to do a deep review of recent sessions and propose batch improvements.
 
 The goal: every conversation makes Claude slightly more accurate on this codebase. Rules compound.
 
